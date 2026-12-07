@@ -10,7 +10,7 @@ Express and MongoDB backend for the [Next.js ecommerce storefront](https://githu
 | `/api/promo` | Promotion-code lookup and management routes. |
 | `/api/admin` | Administration for products, orders, promotions, and users. |
 
-Sign-in issues a JWT. The storefront sends it as an `Authorization: Bearer` header. Route middleware verifies the token for signed-in user operations, and the admin middleware applies to protected management routes. Review individual route policies before deploying. Some promotion and management routes are public in the current implementation.
+Sign-in issues a JWT. The storefront sends it in the `Authorization: Bearer` or `x-auth-token` header, depending on the page. Route middleware verifies the token for signed-in user operations, and the admin middleware applies to protected management routes. Review individual route policies before deploying. Some promotion and management routes are public in the current implementation.
 
 ## Local development
 
